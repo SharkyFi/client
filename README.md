@@ -98,7 +98,7 @@ For example, given these inputs, you will get these values:
 ```js
 const principalLamports = 1e9
 const apr = 145365 / 1000
-const feePermillicentage = 16000
+const feePermillicentage = 20000
 const durationSeconds = 7 * 24 * 60 * 60
 
 // ...calculations
